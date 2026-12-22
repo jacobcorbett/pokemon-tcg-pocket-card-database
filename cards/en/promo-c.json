@@ -337,5 +337,372 @@
     "abilities": [],
     "evolvesFrom": "Dragonair",
     "rarity": null
+  },
+  {
+    "id": "p-c-014",
+    "name": "Venomoth",
+    "element": "Grass",
+    "type": "Pokemon",
+    "subtype": "Stage 1",
+    "effect": null,
+    "health": 80,
+    "set": "Promo-C",
+    "pack": null,
+    "attacks": [
+      {
+        "name": "Flap",
+        "damage": "50",
+        "cost": [
+          "Colorless",
+          "Colorless"
+        ]
+      }
+    ],
+    "retreatCost": 1,
+    "weakness": "Fire",
+    "abilities": [
+      {
+        "name": "Stinging Scales",
+        "effect": "Once during your turn, you may use this Ability. Do 10 damage to each of your opponent's Pok\u00e9mon that has damage on it."
+      }
+    ],
+    "evolvesFrom": "Venonat",
+    "rarity": null
+  },
+  {
+    "id": "p-c-015",
+    "name": "Bellsprout",
+    "element": "Grass",
+    "type": "Pokemon",
+    "subtype": "Basic",
+    "effect": null,
+    "health": 60,
+    "set": "Promo-C",
+    "pack": null,
+    "attacks": [
+      {
+        "name": "Trip Over",
+        "damage": "10+",
+        "cost": [
+          "Grass"
+        ],
+        "effect": "Flip a coin. If heads, this attack does 20 more damage."
+      }
+    ],
+    "retreatCost": 1,
+    "weakness": "Fire",
+    "abilities": [],
+    "evolvesFrom": null,
+    "rarity": null
+  },
+  {
+    "id": "p-c-016",
+    "name": "Weepinbell",
+    "element": "Grass",
+    "type": "Pokemon",
+    "subtype": "Stage 1",
+    "effect": null,
+    "health": 90,
+    "set": "Promo-C",
+    "pack": null,
+    "attacks": [
+      {
+        "name": "Blot",
+        "damage": "30",
+        "cost": [
+          "Grass",
+          "Colorless"
+        ],
+        "effect": "Heal 10 damage from this Pok\u00e9mon."
+      }
+    ],
+    "retreatCost": 2,
+    "weakness": "Fire",
+    "abilities": [],
+    "evolvesFrom": "Bellsprout",
+    "rarity": null
+  },
+  {
+    "id": "p-c-017",
+    "name": "Mega Victreebel ex",
+    "element": "Grass",
+    "type": "Pokemon",
+    "subtype": "Stage 2",
+    "effect": null,
+    "health": 230,
+    "set": "Promo-C",
+    "pack": null,
+    "attacks": [
+      {
+        "name": "Noxious Acid",
+        "damage": "80",
+        "cost": [
+          "Grass",
+          "Grass"
+        ],
+        "effect": "Your opponent's Active Pok\u00e9mon is now Poisoned. Do 30 damage to this Pok\u00e9mon instead of the usual amount for this Special Condition."
+      }
+    ],
+    "retreatCost": 3,
+    "weakness": "Fire",
+    "abilities": [],
+    "evolvesFrom": "Weepinbell",
+    "rarity": null
+  },
+  {
+    "id": "p-c-018",
+    "name": "Heracross",
+    "element": "Grass",
+    "type": "Pokemon",
+    "subtype": "Basic",
+    "effect": null,
+    "health": 100,
+    "set": "Promo-C",
+    "pack": null,
+    "attacks": [
+      {
+        "name": "Megahorn",
+        "damage": "130",
+        "cost": [
+          "Grass",
+          "Colorless",
+          "Colorless"
+        ],
+        "effect": "Flip a coin. If tails, this attack does nothing."
+      }
+    ],
+    "retreatCost": 2,
+    "weakness": "Fire",
+    "abilities": [],
+    "evolvesFrom": null,
+    "rarity": null
+  },
+  {
+    "id": "p-c-019",
+    "name": "Volcarona",
+    "element": "Fire",
+    "type": "Pokemon",
+    "subtype": "Stage 1",
+    "effect": null,
+    "health": 120,
+    "set": "Promo-C",
+    "pack": null,
+    "attacks": [
+      {
+        "name": "Flare Shot",
+        "damage": "180",
+        "cost": [
+          "Fire",
+          "Fire",
+          "Colorless",
+          "Colorless"
+        ],
+        "effect": "Discard all Energy from this Pok\u00e9mon."
+      }
+    ],
+    "retreatCost": 3,
+    "weakness": "Water",
+    "abilities": [],
+    "evolvesFrom": "Larvesta",
+    "rarity": null
+  },
+  {
+    "id": "p-c-020",
+    "name": "Fennekin",
+    "element": "Fire",
+    "type": "Pokemon",
+    "subtype": "Basic",
+    "effect": null,
+    "health": 60,
+    "set": "Promo-C",
+    "pack": null,
+    "attacks": [
+      {
+        "name": "Scratch",
+        "damage": "20",
+        "cost": [
+          "Fire"
+        ]
+      }
+    ],
+    "retreatCost": 1,
+    "weakness": "Water",
+    "abilities": [],
+    "evolvesFrom": null,
+    "rarity": null
+  },
+  {
+    "id": "p-c-021",
+    "name": "Bouffalant",
+    "element": "Colorless",
+    "type": "Pokemon",
+    "subtype": "Basic",
+    "effect": null,
+    "health": 100,
+    "set": "Promo-C",
+    "pack": null,
+    "attacks": [
+      {
+        "name": "Rising Lunge",
+        "damage": "40+",
+        "cost": [
+          "Colorless",
+          "Colorless"
+        ],
+        "effect": "Flip a coin. If heads, this attack does 40 more damage."
+      }
+    ],
+    "retreatCost": 2,
+    "weakness": "Fighting",
+    "abilities": [],
+    "evolvesFrom": null,
+    "rarity": null
+  },
+  {
+    "id": "p-c-022",
+    "name": "Lechonk",
+    "element": "Colorless",
+    "type": "Pokemon",
+    "subtype": "Basic",
+    "effect": null,
+    "health": 60,
+    "set": "Promo-C",
+    "pack": null,
+    "attacks": [
+      {
+        "name": "Follow the Scent",
+        "damage": "",
+        "cost": [
+          "Colorless"
+        ],
+        "effect": "Flip a coin. If heads, put a random card from your discard pile into your hand."
+      }
+    ],
+    "retreatCost": 1,
+    "weakness": "Fighting",
+    "abilities": [],
+    "evolvesFrom": null,
+    "rarity": null
+  },
+  {
+    "id": "p-c-023",
+    "name": "Alder",
+    "element": null,
+    "type": "Trainer",
+    "subtype": "Supporter",
+    "effect": "During this turn, attacks used by your Bouffalant and Volcarona cost 2 less Colorless Energy.",
+    "health": null,
+    "set": "Promo-C",
+    "pack": null,
+    "attacks": [],
+    "retreatCost": null,
+    "weakness": null,
+    "abilities": [],
+    "evolvesFrom": null,
+    "rarity": null
+  },
+  {
+    "id": "p-c-024",
+    "name": "Togepi",
+    "element": "Psychic",
+    "type": "Pokemon",
+    "subtype": "Basic",
+    "effect": null,
+    "health": 60,
+    "set": "Promo-C",
+    "pack": null,
+    "attacks": [
+      {
+        "name": "Fairy Wind",
+        "damage": "10",
+        "cost": [
+          "Colorless"
+        ]
+      }
+    ],
+    "retreatCost": 1,
+    "weakness": "Metal",
+    "abilities": [],
+    "evolvesFrom": null,
+    "rarity": null
+  },
+  {
+    "id": "p-c-025",
+    "name": "Mareep",
+    "element": "Lightning",
+    "type": "Pokemon",
+    "subtype": "Basic",
+    "effect": null,
+    "health": 70,
+    "set": "Promo-C",
+    "pack": null,
+    "attacks": [
+      {
+        "name": "Rear Kick",
+        "damage": "10",
+        "cost": [
+          "Lightning"
+        ]
+      }
+    ],
+    "retreatCost": 1,
+    "weakness": "Fighting",
+    "abilities": [],
+    "evolvesFrom": null,
+    "rarity": null
+  },
+  {
+    "id": "p-c-026",
+    "name": "Flaaffy",
+    "element": "Lightning",
+    "type": "Pokemon",
+    "subtype": "Stage 1",
+    "effect": null,
+    "health": 90,
+    "set": "Promo-C",
+    "pack": null,
+    "attacks": [
+      {
+        "name": "Electric Punch",
+        "damage": "40",
+        "cost": [
+          "Lightning",
+          "Colorless"
+        ]
+      }
+    ],
+    "retreatCost": 1,
+    "weakness": "Fighting",
+    "abilities": [],
+    "evolvesFrom": "Mareep",
+    "rarity": null
+  },
+  {
+    "id": "p-c-027",
+    "name": "Ampharos",
+    "element": "Lightning",
+    "type": "Pokemon",
+    "subtype": "Stage 2",
+    "effect": null,
+    "health": 140,
+    "set": "Promo-C",
+    "pack": null,
+    "attacks": [
+      {
+        "name": "Zapping Bullet",
+        "damage": "90",
+        "cost": [
+          "Lightning",
+          "Lightning",
+          "Colorless"
+        ],
+        "effect": "1 of your opponent's Benched Pok\u00e9mon is chosen at random. This attack also does 20 damage to it."
+      }
+    ],
+    "retreatCost": 1,
+    "weakness": "Fighting",
+    "abilities": [],
+    "evolvesFrom": "Flaaffy",
+    "rarity": null
   }
 ]

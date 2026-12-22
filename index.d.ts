@@ -40,7 +40,8 @@ export interface Ability {
 export interface Card {
   id: string;
   name: string;
-  element: EnergyType | 'Water/Darkness' | 'Psychic/Fighting' | null;
+  element:
+    EnergyType | 'Water/Darkness' | 'Psychic/Fighting' | 'Fire/Psychic' | null;
   type: CardType;
   subtype: CardSubtype;
   effect: string | null;
@@ -83,12 +84,15 @@ export declare const en: {
   dualFusion: Card[];
   promoC: Card[];
   firstPartners: Card[];
+  legendOfTheSilverOcean: Card[];
 };
 
 /** Schema v1 print; legacy fields and print IDs are retained. */
 export interface Print extends Card {
   setId: string;
   number: number;
+  acquisition?: string;
+  preview?: true;
   packs: string[];
   rules: string[];
   sourceUrl: string;

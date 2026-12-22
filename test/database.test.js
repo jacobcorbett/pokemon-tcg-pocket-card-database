@@ -103,3 +103,21 @@ test('gameplay content fingerprints ignore object key ordering', () => {
   );
   assert.equal(gameplayId(gameplayFields(card, [])), before);
 });
+
+test('C2 booster excludes missions and preserves shiny, dual and alternate prints', () => {
+  const cards = database.cardsForSet('c2');
+  assert.equal(
+    cards.filter((c) => c.pack === 'Legend of the Silver Ocean').length,
+    130,
+  );
+  assert.deepEqual(
+    cards.filter((c) => c.acquisition === 'Mission reward').map((c) => c.id),
+    ['c2-099', 'c2-116'],
+  );
+  assert.equal(cards.filter((c) => c.rarity === 'One Shiny Star').length, 10);
+  assert.equal(cards.filter((c) => c.rarity === 'Two Shiny Stars').length, 4);
+  assert.equal(database.findById('c2-014').element, 'Fire/Psychic');
+  assert(database.findById('c2-116').alternatePrintIds.includes('c2-079'));
+  assert.match(database.findById('p-c-017').rules[0], /3 points/);
+  assert.equal(database.findById('sp1-003').weakness, 'Lightning');
+});

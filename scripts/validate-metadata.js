@@ -83,7 +83,16 @@ function validateMetadata() {
       }
       const extra = details[card.id];
       assert(extra, `${card.id}: missing supplementary data`);
-      assert.deepEqual(Object.keys(extra).sort(), [
+      const { acquisition, preview, ...reference } = extra;
+      if (acquisition !== undefined) {
+        assert(typeof acquisition === 'string' && acquisition.trim());
+        assert.equal(card.pack, null);
+      }
+      if (preview !== undefined) {
+        assert.equal(preview, true);
+        assert(acquisition && set.id.startsWith('p-'));
+      }
+      assert.deepEqual(Object.keys(reference).sort(), [
         'packs',
         'rules',
         'sourceUrl',

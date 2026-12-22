@@ -215,3 +215,45 @@ test('Serebii gameplay parser reads source Mew fields and rejects unknown energy
     /Artwork number/,
   );
 });
+
+test('SP1 handles Serebii electric icons and rejects unknown weaknesses', () => {
+  const { parseSerebiiCard } = require('../scripts/reference-serebii');
+  const html = fs.readFileSync(
+    path.join(__dirname, 'fixtures/serebii-sp1-028.html'),
+    'utf8',
+  );
+  const set = require('../data/sets.json').find((s) => s.id === 'sp1');
+  const read = (icon) =>
+    parseSerebiiCard(
+      html.replace('/darkness.png', '/' + icon + '.png'),
+      set,
+      28,
+      null,
+    );
+  assert.equal(read('electric').card.weakness, 'Lightning');
+  assert.throws(() => read('unrecognised'), /Unknown weakness/);
+});
+
+test('C2 joins shiny icons and booster links by number and rejects a different print', () => {
+  const c2 = {
+    ...require('../data/sets.json').find((s) => s.id === 'c2'),
+    expectedCount: 1,
+  };
+  const limitless = html({ rarity: '☆' })
+    .replace(' · Mewtwo pack', '')
+    .replace('/cards/A1/', '/cards/C2/');
+  const checklist =
+    '<table class="dextable"><tr><td><img src="shiny1.png"></td><td><a href="/tcgpocket/legendofthesilverocean/001.shtml"></a></td><td>Example</td><td><a href="booster.shtml"></a></td></tr></table>';
+  const read = (text) =>
+    parseSet(JSON.stringify({ limitless, checklist: text }), c2)[0];
+  assert.equal(read(checklist).card.rarity, 'One Shiny Star');
+  assert.deepEqual(read(checklist).details.packs, [c2.name]);
+  assert.throws(
+    () => read(checklist.replace('Example', 'Other')),
+    /checklist name/,
+  );
+  assert.throws(
+    () => read(checklist.replace('shiny1', 'diamond1')),
+    /rarity conflict/,
+  );
+});

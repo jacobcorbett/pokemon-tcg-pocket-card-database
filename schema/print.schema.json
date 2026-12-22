@@ -28,6 +28,8 @@
     "alternatePrintIds"
   ],
   "properties": {
+    "acquisition": { "type": "string", "minLength": 1 },
+    "preview": { "const": true },
     "id": {
       "type": "string",
       "pattern": "^(?:[a-z][0-9]+[a-z]?|p-[a-z]|sp[0-9]+)-[0-9]{3}$"
@@ -51,7 +53,8 @@
             "Dragon",
             "Colorless",
             "Water/Darkness",
-            "Psychic/Fighting"
+            "Psychic/Fighting",
+            "Fire/Psychic"
           ]
         },
         {
@@ -312,7 +315,8 @@
               "Dragon",
               "Colorless",
               "Water/Darkness",
-              "Psychic/Fighting"
+              "Psychic/Fighting",
+              "Fire/Psychic"
             ]
           },
           "health": {
