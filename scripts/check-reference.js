@@ -19,8 +19,13 @@ for (const entry of report) {
     set.expectedCount,
     `${entry.id}: reference inventory changed`,
   );
+  assert(
+    verification[entry.id],
+    entry.id + ': review the comparison and record the new audit first',
+  );
   const meaningful = entry.changes.filter(
-    (change) => !['rarity', 'set'].includes(change.field),
+    (change) =>
+      change.field !== 'set' && (change.field !== 'rarity' || set.checklistUrl),
   );
   assert.deepEqual(
     meaningful,
@@ -48,13 +53,11 @@ assert.deepEqual(
 );
 const observed = parseInventory(
   fs.readFileSync(path.join(cache, 'sets.html'), 'utf8'),
+  new Map(sets.map((set) => [set.id, set.expectedCount])),
 );
 assert.deepEqual(
   observed.sort(),
-  sets
-    .filter((set) => set.referenceSource !== 'serebii')
-    .map((set) => set.id)
-    .sort(),
+  sets.map((set) => set.id).sort(),
   'Source has new/missing sets; review inventory',
 );
 const pending = require('../data/preview-inventories.json').filter(
@@ -66,5 +69,5 @@ assert.equal(
   `Additional source inventories still need verification: ${pending.map((item) => item.id).join(', ')}`,
 );
 console.log(
-  'No new inventory or gameplay discrepancies (rarity remains unchecked).',
+  'No new inventory or gameplay discrepancies (rarity only compared for checklist-backed C2).',
 );

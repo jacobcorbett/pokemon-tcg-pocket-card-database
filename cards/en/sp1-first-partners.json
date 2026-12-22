@@ -74,7 +74,7 @@
       }
     ],
     "retreatCost": 1,
-    "weakness": null,
+    "weakness": "Lightning",
     "abilities": [],
     "evolvesFrom": null,
     "rarity": "Full Art"
@@ -152,7 +152,7 @@
       }
     ],
     "retreatCost": 2,
-    "weakness": null,
+    "weakness": "Lightning",
     "abilities": [],
     "evolvesFrom": null,
     "rarity": "Full Art"
@@ -230,7 +230,7 @@
       }
     ],
     "retreatCost": 1,
-    "weakness": null,
+    "weakness": "Lightning",
     "abilities": [],
     "evolvesFrom": null,
     "rarity": "Full Art"
@@ -308,7 +308,7 @@
       }
     ],
     "retreatCost": 1,
-    "weakness": null,
+    "weakness": "Lightning",
     "abilities": [],
     "evolvesFrom": null,
     "rarity": "Full Art"
@@ -386,7 +386,7 @@
       }
     ],
     "retreatCost": 1,
-    "weakness": null,
+    "weakness": "Lightning",
     "abilities": [],
     "evolvesFrom": null,
     "rarity": "Full Art"
@@ -463,7 +463,7 @@
       }
     ],
     "retreatCost": 1,
-    "weakness": null,
+    "weakness": "Lightning",
     "abilities": [],
     "evolvesFrom": null,
     "rarity": "Full Art"
@@ -544,7 +544,7 @@
       }
     ],
     "retreatCost": 1,
-    "weakness": null,
+    "weakness": "Lightning",
     "abilities": [],
     "evolvesFrom": null,
     "rarity": "Full Art"
@@ -623,7 +623,7 @@
       }
     ],
     "retreatCost": 1,
-    "weakness": null,
+    "weakness": "Lightning",
     "abilities": [],
     "evolvesFrom": null,
     "rarity": "Full Art"
@@ -702,7 +702,7 @@
       }
     ],
     "retreatCost": 1,
-    "weakness": null,
+    "weakness": "Lightning",
     "abilities": [],
     "evolvesFrom": null,
     "rarity": "Full Art"

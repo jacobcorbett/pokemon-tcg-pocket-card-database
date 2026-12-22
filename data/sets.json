@@ -255,7 +255,7 @@
     "name": "Promo-C",
     "file": "promo-c.json",
     "exportName": "promoC",
-    "expectedCount": 13,
+    "expectedCount": 27,
     "releaseDate": null,
     "sourceUrl": "https://pocket.limitlesstcg.com/cards/P-C"
   },
@@ -270,5 +270,16 @@
     "sourceUrl": "https://www.serebii.net/tcgpocket/firstpartners/",
     "referenceSource": "serebii",
     "artworkUrlTemplate": "https://www.serebii.net/tcgpocket/firstpartners/{number}.jpg"
+  },
+  {
+    "id": "c2",
+    "code": "C2",
+    "name": "Legend of the Silver Ocean",
+    "file": "c2-legend-of-the-silver-ocean.json",
+    "exportName": "legendOfTheSilverOcean",
+    "expectedCount": 132,
+    "releaseDate": "2026-12-16",
+    "sourceUrl": "https://pocket.limitlesstcg.com/cards/C2",
+    "checklistUrl": "https://www.serebii.net/tcgpocket/legendofthesilverocean/"
   }
 ]

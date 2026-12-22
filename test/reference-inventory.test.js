@@ -20,3 +20,12 @@ test('inventory discovery fails closed on empty pages or unknown link formats', 
     /Unrecognised reference inventory link/,
   );
 });
+
+test('Limitless count changes fail even when another reference supplies gameplay', () => {
+  const page =
+    '<table><tr><td><a href="/cards/SP1">First Partners</a></td><td>31</td></tr></table>';
+  assert.throws(
+    () => parseInventory(page, new Map([['sp1', 30]])),
+    /index count changed/,
+  );
+});

@@ -50,6 +50,39 @@ function parseSet(html, set) {
       ),
     );
   }
+  if (set.checklistUrl) {
+    const { checklist, limitless } = JSON.parse(html);
+    const { serebiiChecklist } = require('./reference-serebii');
+    const rows = serebiiChecklist(checklist, {
+      ...set,
+      sourceUrl: set.checklistUrl,
+    });
+    const entries = parseSet(limitless, { ...set, checklistUrl: undefined });
+    if (set.id !== 'c2' || rows.length !== entries.length)
+      throw new Error('Review checklist adapter and count');
+    for (const [i, { card, details }] of entries.entries()) {
+      const row = rows[i];
+      if (row.name !== card.name || card.pack)
+        throw new Error(card.id + ': review checklist name or pack');
+      if (
+        row.rarity !== card.rarity &&
+        !(row.rarity === 'One Shiny Star' && card.rarity === 'Full Art') &&
+        !(
+          row.rarity === 'Two Shiny Stars' &&
+          card.rarity === 'Full Art EX/Support'
+        )
+      )
+        throw new Error(card.id + ': rarity conflict');
+      card.rarity = row.rarity;
+      if (row.boosters.length) {
+        if (row.boosters.length !== 1 || row.boosters[0] !== 'booster.shtml')
+          throw new Error(card.id + ': unexpected booster');
+        card.pack = set.name;
+        details.packs = [set.name];
+      }
+    }
+    return entries;
+  }
   const $ = load(html);
   $('br').replaceWith(' ');
   const result = [];
@@ -260,6 +293,25 @@ async function main() {
           }),
         );
       }
+    } else if (set.checklistUrl) {
+      const pages = {};
+      const dates = [];
+      for (const [key, url] of Object.entries({
+        limitless: set.sourceUrl + '?display=full&show=all',
+        checklist: set.checklistUrl,
+      })) {
+        const file = path.join(cache, set.id + '-' + key + '.html');
+        if (refresh && fs.existsSync(file)) fs.unlinkSync(file);
+        pages[key] = await fetchPage(url, file);
+        const meta = file.replace(/\.html$/, '.meta.json');
+        dates.push(JSON.parse(fs.readFileSync(meta)).retrievedAt);
+      }
+      html = JSON.stringify(pages);
+      fs.writeFileSync(cachedFile, html);
+      fs.writeFileSync(
+        path.join(cache, set.id + '.meta.json'),
+        JSON.stringify({ retrievedAt: dates.sort()[0] }),
+      );
     } else
       html = await fetchPage(
         `${set.sourceUrl}?display=full&show=all`,

@@ -33,7 +33,7 @@ Additional v1 print fields:
 | number            | Number within the set                                              |
 | packs             | Named pack labels observed on the reference; [] means unspecified  |
 | rules             | Source-derived card rule text, including ex/Mega ex knockout rules |
-| sourceUrl         | Per-card Limitless reference URL                                   |
+| sourceUrl         | Per-card primary reference URL                                     |
 | gameplayId        | SHA-256 fingerprint of gameplay fields and rule text               |
 | alternatePrintIds | Other prints with the exact same gameplay fingerprint              |
 
@@ -50,9 +50,12 @@ Fingerprints are **content identifiers**, not permanent game card IDs: correctin
 text, damage, energy costs or rules changes the fingerprint. Store stable print
 IDs in long-lived collections and derive groups from the chosen snapshot.
 
+Optional `preview: true` marks a verified print awaiting release confirmation.
+Missing flags give no guarantee of availability. Optional `acquisition` identifies
+a known event or mission outside the regular booster pool.
+
 Grouping does not establish deck legality, make effects executable, or account
-for metadata not yet captured by this schema. Release status, promo acquisition
-channels and complete availability information remain unknown.
+for metadata not yet captured by this schema. Availability coverage is partial.
 
 ## Set metadata and snapshot integrity
 

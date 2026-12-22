@@ -44,7 +44,8 @@
             "Dragon",
             "Colorless",
             "Water/Darkness",
-            "Psychic/Fighting"
+            "Psychic/Fighting",
+            "Fire/Psychic"
           ]
         },
         {
@@ -266,7 +267,8 @@
               "Dragon",
               "Colorless",
               "Water/Darkness",
-              "Psychic/Fighting"
+              "Psychic/Fighting",
+              "Fire/Psychic"
             ]
           },
           "health": {

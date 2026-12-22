@@ -23,7 +23,7 @@ for (const set of inventory) {
     const current = cards.find((c) => c.id === card.id);
     if (!current) throw new Error(`${card.id}: missing`);
     for (const field of Object.keys(card).filter(
-      (field) => !['rarity', 'set'].includes(field),
+      (field) => field !== 'set' && (field !== 'rarity' || set.checklistUrl),
     )) {
       if (comparable(current[field]) !== comparable(card[field]))
         differences.push({
@@ -68,6 +68,7 @@ for (const set of inventory) {
       )
       .digest('hex'),
     checkedFields: [
+      ...(set.checklistUrl ? ['rarity'] : []),
       'id',
       'name',
       'element',
@@ -85,10 +86,14 @@ for (const set of inventory) {
       'packs',
       'sourceUrl',
     ],
-    uncheckedFields: ['rarity'],
+    uncheckedFields: set.checklistUrl ? [] : ['rarity'],
     unresolvedDifferences: differences,
-    notes:
-      set.referenceSource === 'serebii'
+    notes: set.checklistUrl
+      ? [
+          'Limitless gameplay and numbered Serebii checklist compared. Bundle hash covers both pages. Rarities use checklist icons.',
+          'Silver Feather 099 and Lugia ex 116 are mission rewards outside the booster.',
+        ]
+      : set.referenceSource === 'serebii'
         ? [
             'Complete Serebii numbered checklist and all 30 per-card pages compared; Pokemon Zone independently confirms the names and count.',
             'SP1 release date is October 31 per the official announcement; Pokemon Zone lists October 29, so its conflicting date is not used.',

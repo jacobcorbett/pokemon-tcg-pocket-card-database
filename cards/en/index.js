@@ -27,7 +27,9 @@ const dualFusion = require('./c1-dual-fusion.json');
 const promoC = require('./promo-c.json');
 
 const firstPartners = require('./sp1-first-partners.json');
+const legendOfTheSilverOcean = require('./c2-legend-of-the-silver-ocean.json');
 module.exports = {
+  legendOfTheSilverOcean,
   firstPartners,
   dualFusion,
   promoC,

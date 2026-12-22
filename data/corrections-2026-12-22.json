@@ -1,0 +1,98 @@
+{
+  "date": "2026-12-22",
+  "addedSets": [
+    "c2"
+  ],
+  "addedPrints": 146,
+  "changedCards": [
+    {
+      "id": "sp1-003",
+      "field": "weakness",
+      "before": null,
+      "after": "Lightning",
+      "sourceUrl": "https://www.serebii.net/tcgpocket/firstpartners/003.shtml"
+    },
+    {
+      "id": "sp1-006",
+      "field": "weakness",
+      "before": null,
+      "after": "Lightning",
+      "sourceUrl": "https://www.serebii.net/tcgpocket/firstpartners/006.shtml"
+    },
+    {
+      "id": "sp1-009",
+      "field": "weakness",
+      "before": null,
+      "after": "Lightning",
+      "sourceUrl": "https://www.serebii.net/tcgpocket/firstpartners/009.shtml"
+    },
+    {
+      "id": "sp1-012",
+      "field": "weakness",
+      "before": null,
+      "after": "Lightning",
+      "sourceUrl": "https://www.serebii.net/tcgpocket/firstpartners/012.shtml"
+    },
+    {
+      "id": "sp1-015",
+      "field": "weakness",
+      "before": null,
+      "after": "Lightning",
+      "sourceUrl": "https://www.serebii.net/tcgpocket/firstpartners/015.shtml"
+    },
+    {
+      "id": "sp1-018",
+      "field": "weakness",
+      "before": null,
+      "after": "Lightning",
+      "sourceUrl": "https://www.serebii.net/tcgpocket/firstpartners/018.shtml"
+    },
+    {
+      "id": "sp1-021",
+      "field": "weakness",
+      "before": null,
+      "after": "Lightning",
+      "sourceUrl": "https://www.serebii.net/tcgpocket/firstpartners/021.shtml"
+    },
+    {
+      "id": "sp1-024",
+      "field": "weakness",
+      "before": null,
+      "after": "Lightning",
+      "sourceUrl": "https://www.serebii.net/tcgpocket/firstpartners/024.shtml"
+    },
+    {
+      "id": "sp1-027",
+      "field": "weakness",
+      "before": null,
+      "after": "Lightning",
+      "sourceUrl": "https://www.serebii.net/tcgpocket/firstpartners/027.shtml"
+    }
+  ],
+  "sources": [
+    "https://pocket.limitlesstcg.com/cards/C2",
+    "https://pocket.limitlesstcg.com/cards/P-C",
+    "https://pocket.limitlesstcg.com/cards/SP1",
+    "https://www.serebii.net/tcgpocket/legendofthesilverocean/",
+    "https://www.serebii.net/tcgpocket/promo-c/",
+    "https://www.serebii.net/tcgpocket/firstpartners/",
+    "https://www.pokemon-zone.com/sets/c2/",
+    "https://www.pokemon-zone.com/sets/promo-c/",
+    "https://www.pokemon-zone.com/sets/sp1/",
+    "https://www.pokemon-zone.com/sets/promo-c/packs/promo-pack-c-series-vol-2/",
+    "https://www.pokemon.com/us/news/pokemon-tcg-pocket-legend-of-the-silver-ocean-expansion-now-available",
+    "https://tcgpockettrades.com/en/guides/c2-lugia-ex-116-missions/",
+    "https://pokebase.app/pokemon-tcg-pocket/p/c2-secret-missions-lugia",
+    "https://bulbapedia.bulbagarden.net/wiki/Togepi_(Promo-C_24)",
+    "https://bulbapedia.bulbagarden.net/wiki/Mareep_(Promo-C_25)",
+    "https://bulbapedia.bulbagarden.net/wiki/Flaaffy_(Promo-C_26)",
+    "https://bulbapedia.bulbagarden.net/wiki/Ampharos_(Promo-C_27)"
+  ],
+  "notes": [
+    "All three inventories list 28 sets. C2 released 16 December. Serebii lists 88 base cards and 132 numbered prints. Its checklist confirms 117–126 are One Shiny Star and 127–130 Two Shiny Stars. Only 099 and 116 are outside the booster.",
+    "Compared Limitless with 146 individual Serebii pages for HP, types, attack costs, damage, effects, abilities, weakness, retreat and knockout points where applicable. Retain printed English wording for C2 008/120, 026/057/092, 041/093, 084 and 103. Promo-C 017 printed Mega Evolution rule and Limitless award three points, Serebii says two.",
+    "Promo-C 014–023 are previews for Vol. 2, scheduled 31 December Pacific time. 024 is expected 1 January UTC. 025–027 are expected 8, 15 and 22 January respectively. Recheck release evidence before removing preview flags.",
+    "SP1 retains all three Mew prints. Serebii electric.png is Lightning, matching Limitless for all nine corrected weaknesses. Limitless and Pokémon Zone list 29 October versus the official 31 October release.",
+    "Retain Limitless names over Serebii checklist differences for P-A 037, B2a 088/105, B2b 009/076/111 and C1 157. Pokémon Zone headline totals for A1a, A4b and B4b differ from the complete numbered Limitless and Serebii lists."
+  ]
+}

@@ -91,3 +91,21 @@ the actual Serebii pages. Artwork uses the set's verified URL template. Numbered
 Mew prints 028, 029 and 030 must remain separate. Promo-marked rarity remains null.
 The source adapter fails for unreviewed sets instead of assuming matching layouts.
 The normal full refresh also fetches Serebii's expansion/special/promo inventory.
+
+## Weekly review
+
+Use a separate task worktree. Register a new set before parsing so the legacy
+label includes its name. Retain dated copies of all three indexes and the full
+comparison outside Git. If Pokémon Zone returns 403, save and reconcile the
+complete current rendered index and affected checklists. A blocked page alone
+is insufficient. Compare numbered rows including secret prints and duplicates.
+
+Limitless now lists SP1 too. Keep its Serebii artwork and gameplay provenance.
+C2 bundles the full Limitless page with the Serebii checklist for its numbered
+rarity icons and booster links. Compare changes in both sources before recording
+an audit. Review mission rewards outside the pack separately. Revisit each
+preview in card-details.json even if counts have not changed. Verify availability
+from events before removing the flag. Stage thumbnails and run archive retries
+independently of gameplay review. After edits rerun the full cached comparison,
+review all differences, then run record-audit, check-reference and the release
+checks. Keep pending work visible.

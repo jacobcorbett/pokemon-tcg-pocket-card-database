@@ -8,6 +8,7 @@ const energies = {
   fire: 'Fire',
   water: 'Water',
   lightning: 'Lightning',
+  electric: 'Lightning',
   psychic: 'Psychic',
   fighting: 'Fighting',
   darkness: 'Darkness',
@@ -93,10 +94,10 @@ function parseSerebiiCard(html, set, number, rarity) {
     .filter((_, n) => clean($(n).text()) === 'Weakness')
     .first()
     .parent();
-  const weakness =
-    energies[
-      energy(weaknessRow.children('td').eq(1).find('img').attr('src'))
-    ] || null;
+  assert(weaknessRow.length, 'Missing weakness row');
+  const icon = weaknessRow.children('td').eq(1).find('img');
+  const weakness = icon.length ? energies[energy(icon.attr('src'))] : null;
+  assert(weakness !== undefined, 'Unknown weakness');
   const retreatCell = table
     .find('td')
     .filter((_, n) => clean($(n).text()) === 'Retreat Cost')
@@ -142,6 +143,12 @@ function serebiiChecklist(html, set) {
     const number = Number(link.attr('href').match(/(\d{3})\.shtml$/)[1]);
     const rarityImage = row.children('td').first().find('img').attr('src');
     const rarity = {
+      'diamond1.png': 'Common',
+      'diamond2.png': 'Uncommon',
+      'diamond3.png': 'Rare',
+      'diamond4.png': 'Rare EX',
+      'shiny1.png': 'One Shiny Star',
+      'shiny2.png': 'Two Shiny Stars',
       'star1.png': 'Full Art',
       'star2.png': 'Full Art EX/Support',
       'star3.png': 'Immersive',
@@ -149,7 +156,14 @@ function serebiiChecklist(html, set) {
       'promo.png': null,
     }[rarityImage?.split('/').pop()];
     assert(rarity !== undefined, `Unknown rarity ${rarityImage}`);
-    out.push({ number, name: clean(row.children('td').eq(2).text()), rarity });
+    const name = clean(row.children('td').eq(2).text());
+    const boosters = row
+      .children('td')
+      .last()
+      .find('a[href]')
+      .map((_, n) => $(n).attr('href'))
+      .get();
+    out.push({ number, name, rarity, boosters });
   });
   assert(out.length === set.expectedCount, 'Checklist count mismatch');
   out.sort((a, b) => a.number - b.number);
